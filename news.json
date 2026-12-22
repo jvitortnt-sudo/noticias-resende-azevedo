@@ -1,10 +1,15 @@
 {
- "atualizado": "2026-12-22T10:53:30.887392+00:00",
+ "atualizado": "2026-12-22T20:52:31.663784+00:00",
  "fontes": [
-  "STJ",
-  "TJMG"
+  "STJ"
  ],
  "itens": [
+  {
+   "fonte": "STJ",
+   "titulo": "STJ Notícias aborda nulidade de intimação por WhatsApp para autorizar prisão de devedor de pensão",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/22122026-STJ-Noticias-aborda-nulidade-de-intimacao-por-WhatsApp-para-autorizar-prisao-de-devedor-de-pensao-.aspx",
+   "data": "2026-12-22T10:05:00+00:00"
+  },
   {
    "fonte": "STJ",
    "titulo": "Intimação para cumprimento de sentença de assistido pela Defensoria Pública deve ser feita por aviso de recebimento",
@@ -16,18 +21,6 @@
    "titulo": "Portaria define feriados e pontos facultativos do STJ em 2027",
    "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/21122026-Portaria-define-feriados-e-pontos-facultativos-do-STJ-em-2027.aspx",
    "data": "2026-12-21T18:20:00+00:00"
-  },
-  {
-   "fonte": "TJMG",
-   "titulo": "Ejef divulga \"Julgados em Números\" com análise de processos com condenações por racismo",
-   "link": "https://www.tjmg.jus.br/contenthyperlink.jsp?lumItemId=8ACC80AAA257AFD401A25CBEB8AB333F",
-   "data": "2026-12-21T17:00:00+00:00"
-  },
-  {
-   "fonte": "TJMG",
-   "titulo": "Empresa de eventos deve indenizar formandas que ficaram sem formatura",
-   "link": "https://www.tjmg.jus.br/contenthyperlink.jsp?lumItemId=8ACC82BBA1C2746501A1CC116A885605",
-   "data": "2026-12-21T12:19:00+00:00"
   },
   {
    "fonte": "STJ",
@@ -46,36 +39,6 @@
    "titulo": "Relator mantém prisão preventiva de empresário foragido investigado na Operação Gutenberg",
    "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/18122026-Relator-mantem-prisao-preventiva-de-empresario-foragido-investigado-na-Operacao-Gutenberg.aspx",
    "data": "2026-12-18T21:57:00+00:00"
-  },
-  {
-   "fonte": "TJMG",
-   "titulo": "Ministra Cármen Lúcia visita programa de formação musical do TJMG",
-   "link": "https://www.tjmg.jus.br/contenthyperlink.jsp?lumItemId=8ACC80FCA27ED73A01A28B058FB03C8F",
-   "data": "2026-12-18T21:06:00+00:00"
-  },
-  {
-   "fonte": "STJ",
-   "titulo": "Estatísticas dos órgãos de direito penal registram mais de 219 mil decisões em 2026",
-   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/18122026-Estatisticas-dos-orgaos-de-direito-penal-registram-mais-de-219-mil-decisoes-em-2026.aspx",
-   "data": "2026-12-18T20:34:00+00:00"
-  },
-  {
-   "fonte": "TJMG",
-   "titulo": "TJMG e Defensoria Pública da União assinam acordo para atendimento integrado",
-   "link": "https://www.tjmg.jus.br/contenthyperlink.jsp?lumItemId=8ACC82FAA27BB34E01A28A71ACF32AA5",
-   "data": "2026-12-18T19:24:00+00:00"
-  },
-  {
-   "fonte": "TJMG",
-   "titulo": "TJBA e TJMG promovem intercâmbio institucional na área da infância e da juventude",
-   "link": "https://www.tjmg.jus.br/contenthyperlink.jsp?lumItemId=8ACC80FCA27ED73A01A28AE04B5E4E5D",
-   "data": "2026-12-18T19:16:00+00:00"
-  },
-  {
-   "fonte": "TJMG",
-   "titulo": "Homem é condenado por esfaquear morador que estava deitado na porta de casa em BH",
-   "link": "https://www.tjmg.jus.br/contenthyperlink.jsp?lumItemId=8ACC82FAA27BB34E01A28A889EE257D9",
-   "data": "2026-12-18T18:58:00+00:00"
   }
  ]
 }
