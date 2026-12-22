@@ -1,0 +1,28 @@
+name: Atualizar notícias
+
+on:
+  schedule:
+    - cron: "17 10,15,21 * * *"   # 7h17, 12h17 e 18h17 (Brasília)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python update_news.py news.json
+      - name: Gravar se mudou
+        run: |
+          if ! git diff --quiet news.json; then
+            git config user.name "Atualizador de notícias"
+            git config user.email "noticias@resendeazevedo.com.br"
+            git add news.json
+            git commit -m "Atualiza notícias"
+            git push
+          fi
