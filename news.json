@@ -1,9 +1,52 @@
 {
- "atualizado": "2026-12-23T01:26:39.624851+00:00",
+ "atualizado": "2026-12-23T17:23:54.420232+00:00",
  "fontes": [
-  "STJ"
+  "STJ",
+  "TJMG"
  ],
  "itens": [
+  {
+   "fonte": "STJ",
+   "titulo": "Presidente do STJ esclarece alcance de decisão que visa assegurar a continuidade da iluminação pública de SP",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/23122026-Presidente-do-STJ-esclarece-alcance-de-decisao-que-visa-assegurar-a-continuidade-da-iluminacao-publica-de-SP.aspx",
+   "data": "2026-12-23T14:40:00+00:00"
+  },
+  {
+   "fonte": "STJ",
+   "titulo": "STJ alerta para o golpe do falso atendimento judicial",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/23122026-STJ-alerta-para-o-golpe-do-falso-atendimento-judicial.aspx",
+   "data": "2026-12-23T13:11:00+00:00"
+  },
+  {
+   "fonte": "TJMG",
+   "titulo": "Justiça concede liminar ao Grupo Diários Associados em pedido de Recuperação Judicial",
+   "link": "https://www.tjmg.jus.br/contenthyperlink.jsp?lumItemId=8ACC82FAA27BB34E01A2A3009C631819",
+   "data": "2026-12-23T12:58:00+00:00"
+  },
+  {
+   "fonte": "STJ",
+   "titulo": "Mantida prisão de acusada de esquema para levar quase 20 kg de drogas e 130 celulares a presídio do Rio",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/23122026-Mantida-prisao-de-acusada-de-esquema-para-levar-quase-20-kg-de-drogas-e-130-celulares-a-presidio-do-Rio.aspx",
+   "data": "2026-12-23T10:00:00+00:00"
+  },
+  {
+   "fonte": "STJ",
+   "titulo": "Primeira sessão virtual para análise de agravos contra decisões da Presidência tem 218 casos julgados e baixa distribuição",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/23122026-Primeira-sessao-virtual-para-analise-de-agravos-contra-decisoes-da-Presidencia-tem-218-casos-julgados-e-baixa.aspx",
+   "data": "2026-12-23T09:50:00+00:00"
+  },
+  {
+   "fonte": "TJMG",
+   "titulo": "TJMG vence o 1º Prêmio Pena Justa/CNJ com documentário produzido pela Dircom",
+   "link": "https://www.tjmg.jus.br/contenthyperlink.jsp?lumItemId=8ACC80AAA257AFD401A25BE999A95822",
+   "data": "2026-12-22T17:31:00+00:00"
+  },
+  {
+   "fonte": "TJMG",
+   "titulo": "Homem é condenado à prisão por injúria homofóbica e ameaça",
+   "link": "https://www.tjmg.jus.br/contenthyperlink.jsp?lumItemId=8ACC82BBA20A702B01A20F1EA23B69F7",
+   "data": "2026-12-22T12:01:00+00:00"
+  },
   {
    "fonte": "STJ",
    "titulo": "STJ Notícias aborda nulidade de intimação por WhatsApp para autorizar prisão de devedor de pensão",
@@ -17,28 +60,22 @@
    "data": "2026-12-22T09:50:00+00:00"
   },
   {
-   "fonte": "STJ",
-   "titulo": "Portaria define feriados e pontos facultativos do STJ em 2027",
-   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/21122026-Portaria-define-feriados-e-pontos-facultativos-do-STJ-em-2027.aspx",
-   "data": "2026-12-21T18:20:00+00:00"
+   "fonte": "TJMG",
+   "titulo": "Ejef divulga \"Julgados em Números\" com análise de processos com condenações por racismo",
+   "link": "https://www.tjmg.jus.br/contenthyperlink.jsp?lumItemId=8ACC80AAA257AFD401A25CBEB8AB333F",
+   "data": "2026-12-21T17:00:00+00:00"
   },
   {
-   "fonte": "STJ",
-   "titulo": "Presidente e vice-presidente do STJ vão dividir plantão durante recesso e férias forenses",
-   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/21122026-Presidente-e-vice-presidente-do-STJ-vao-dividir-plantao-durante-recesso-e-ferias-forenses.aspx",
-   "data": "2026-12-21T09:50:00+00:00"
+   "fonte": "TJMG",
+   "titulo": "Empresa de eventos deve indenizar formandas que ficaram sem formatura",
+   "link": "https://www.tjmg.jus.br/contenthyperlink.jsp?lumItemId=8ACC82BBA1C2746501A1CC116A885605",
+   "data": "2026-12-21T12:19:00+00:00"
   },
   {
-   "fonte": "STJ",
-   "titulo": "Enfam encerra a última formação inicial de 2026",
-   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/18122026-Enfam-encerra-a-ultima-formacao.aspx",
-   "data": "2026-12-19T01:23:00+00:00"
-  },
-  {
-   "fonte": "STJ",
-   "titulo": "Relator mantém prisão preventiva de empresário foragido investigado na Operação Gutenberg",
-   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/18122026-Relator-mantem-prisao-preventiva-de-empresario-foragido-investigado-na-Operacao-Gutenberg.aspx",
-   "data": "2026-12-18T21:57:00+00:00"
+   "fonte": "TJMG",
+   "titulo": "Ministra Cármen Lúcia visita programa de formação musical do TJMG",
+   "link": "https://www.tjmg.jus.br/contenthyperlink.jsp?lumItemId=8ACC80FCA27ED73A01A28B058FB03C8F",
+   "data": "2026-12-18T21:06:00+00:00"
   }
  ]
 }
