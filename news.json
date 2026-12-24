@@ -1,21 +1,20 @@
 {
- "atualizado": "2026-12-23T17:23:54.420232+00:00",
+ "atualizado": "2026-12-24T01:31:34.058072+00:00",
  "fontes": [
-  "STJ",
   "TJMG"
  ],
  "itens": [
   {
-   "fonte": "STJ",
-   "titulo": "Presidente do STJ esclarece alcance de decisão que visa assegurar a continuidade da iluminação pública de SP",
-   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/23122026-Presidente-do-STJ-esclarece-alcance-de-decisao-que-visa-assegurar-a-continuidade-da-iluminacao-publica-de-SP.aspx",
-   "data": "2026-12-23T14:40:00+00:00"
+   "fonte": "TJMG",
+   "titulo": "Juiz de Fora promove ações para pessoas em situação de rua e vulnerabilidade social",
+   "link": "https://www.tjmg.jus.br/contenthyperlink.jsp?lumItemId=8ACC80AAA257AFD401A26666A2456276",
+   "data": "2026-12-23T18:00:00+00:00"
   },
   {
-   "fonte": "STJ",
-   "titulo": "STJ alerta para o golpe do falso atendimento judicial",
-   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/23122026-STJ-alerta-para-o-golpe-do-falso-atendimento-judicial.aspx",
-   "data": "2026-12-23T13:11:00+00:00"
+   "fonte": "TJMG",
+   "titulo": "Suspeito de roubar casal de idosos e violentar sexualmente mulher é mantido preso em BH",
+   "link": "https://www.tjmg.jus.br/contenthyperlink.jsp?lumItemId=8ACC82FAA27BB34E01A2A3188ED622F5",
+   "data": "2026-12-23T13:22:00+00:00"
   },
   {
    "fonte": "TJMG",
@@ -24,16 +23,10 @@
    "data": "2026-12-23T12:58:00+00:00"
   },
   {
-   "fonte": "STJ",
-   "titulo": "Mantida prisão de acusada de esquema para levar quase 20 kg de drogas e 130 celulares a presídio do Rio",
-   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/23122026-Mantida-prisao-de-acusada-de-esquema-para-levar-quase-20-kg-de-drogas-e-130-celulares-a-presidio-do-Rio.aspx",
-   "data": "2026-12-23T10:00:00+00:00"
-  },
-  {
-   "fonte": "STJ",
-   "titulo": "Primeira sessão virtual para análise de agravos contra decisões da Presidência tem 218 casos julgados e baixa distribuição",
-   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/23122026-Primeira-sessao-virtual-para-analise-de-agravos-contra-decisoes-da-Presidencia-tem-218-casos-julgados-e-baixa.aspx",
-   "data": "2026-12-23T09:50:00+00:00"
+   "fonte": "TJMG",
+   "titulo": "Campanha solidária arrecada mais de 3,2 toneladas de alimentos no Fórum Cível e Fazendário",
+   "link": "https://www.tjmg.jus.br/contenthyperlink.jsp?lumItemId=8ACC80FCA27ED73A01A2A27366AD022E",
+   "data": "2026-12-23T10:24:00+00:00"
   },
   {
    "fonte": "TJMG",
@@ -46,36 +39,6 @@
    "titulo": "Homem é condenado à prisão por injúria homofóbica e ameaça",
    "link": "https://www.tjmg.jus.br/contenthyperlink.jsp?lumItemId=8ACC82BBA20A702B01A20F1EA23B69F7",
    "data": "2026-12-22T12:01:00+00:00"
-  },
-  {
-   "fonte": "STJ",
-   "titulo": "STJ Notícias aborda nulidade de intimação por WhatsApp para autorizar prisão de devedor de pensão",
-   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/22122026-STJ-Noticias-aborda-nulidade-de-intimacao-por-WhatsApp-para-autorizar-prisao-de-devedor-de-pensao-.aspx",
-   "data": "2026-12-22T10:05:00+00:00"
-  },
-  {
-   "fonte": "STJ",
-   "titulo": "Intimação para cumprimento de sentença de assistido pela Defensoria Pública deve ser feita por aviso de recebimento",
-   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/22122026-Intimacao-para-cumprimento-de-sentenca-de-assistido-pela-Defensoria-Publica-deve-ser-feita-por-aviso.aspx",
-   "data": "2026-12-22T09:50:00+00:00"
-  },
-  {
-   "fonte": "TJMG",
-   "titulo": "Ejef divulga \"Julgados em Números\" com análise de processos com condenações por racismo",
-   "link": "https://www.tjmg.jus.br/contenthyperlink.jsp?lumItemId=8ACC80AAA257AFD401A25CBEB8AB333F",
-   "data": "2026-12-21T17:00:00+00:00"
-  },
-  {
-   "fonte": "TJMG",
-   "titulo": "Empresa de eventos deve indenizar formandas que ficaram sem formatura",
-   "link": "https://www.tjmg.jus.br/contenthyperlink.jsp?lumItemId=8ACC82BBA1C2746501A1CC116A885605",
-   "data": "2026-12-21T12:19:00+00:00"
-  },
-  {
-   "fonte": "TJMG",
-   "titulo": "Ministra Cármen Lúcia visita programa de formação musical do TJMG",
-   "link": "https://www.tjmg.jus.br/contenthyperlink.jsp?lumItemId=8ACC80FCA27ED73A01A28B058FB03C8F",
-   "data": "2026-12-18T21:06:00+00:00"
   }
  ]
 }
