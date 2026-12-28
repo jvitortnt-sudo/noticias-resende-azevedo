@@ -1,9 +1,21 @@
 {
- "atualizado": "2026-12-28T01:12:57.827328+00:00",
+ "atualizado": "2026-12-28T20:51:03.235412+00:00",
  "fontes": [
   "STJ"
  ],
  "itens": [
+  {
+   "fonte": "STJ",
+   "titulo": "Tribunal terá sistema atualizado para calcular custas processuais conforme novos critérios legais",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/28122026-Tribunal-tera-sistema-atualizado-para-calcular-custas-processuais-conforme-novos-criterios-legais.aspx",
+   "data": "2026-12-28T09:55:00+00:00"
+  },
+  {
+   "fonte": "STJ",
+   "titulo": "Divulgada lista de 78 desembargadores estaduais que concorrem às vagas de ministro, com 17 mulheres inscritas",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/28122026-Divulgada-lista-de-78-desembargadores-estaduais-que-concorrem-as-vagas-de-ministro--com-17-mulheres-inscritas.aspx",
+   "data": "2026-12-28T09:50:00+00:00"
+  },
   {
    "fonte": "STJ",
    "titulo": "STJ cumpre meta do CNJ para julgamento de casos de violência contra a mulher",
@@ -27,18 +39,6 @@
    "titulo": "Presidente do STJ esclarece alcance de decisão que visa assegurar a continuidade da iluminação pública de SP",
    "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/23122026-Presidente-do-STJ-esclarece-alcance-de-decisao-que-visa-assegurar-a-continuidade-da-iluminacao-publica-de-SP.aspx",
    "data": "2026-12-23T14:40:00+00:00"
-  },
-  {
-   "fonte": "STJ",
-   "titulo": "STJ alerta para o golpe do falso atendimento judicial",
-   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/23122026-STJ-alerta-para-o-golpe-do-falso-atendimento-judicial.aspx",
-   "data": "2026-12-23T13:11:00+00:00"
-  },
-  {
-   "fonte": "STJ",
-   "titulo": "Mantida prisão de acusada de esquema para levar quase 20 kg de drogas e 130 celulares a presídio do Rio",
-   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/23122026-Mantida-prisao-de-acusada-de-esquema-para-levar-quase-20-kg-de-drogas-e-130-celulares-a-presidio-do-Rio.aspx",
-   "data": "2026-12-23T10:00:00+00:00"
   }
  ]
 }
