@@ -1,9 +1,33 @@
 {
- "atualizado": "2026-12-29T03:43:37.401043+00:00",
+ "atualizado": "2026-12-29T18:05:49.096909+00:00",
  "fontes": [
   "STJ"
  ],
  "itens": [
+  {
+   "fonte": "STJ",
+   "titulo": "STJ abre novo prazo para habilitação de expositores na Feira do Pequeno Produtor",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/29122026-STJ-abre-novo-prazo-para-habilitacao-de-expositores-na-Feira-do-Pequeno-Produtor.aspx",
+   "data": "2026-12-29T17:26:00+00:00"
+  },
+  {
+   "fonte": "STJ",
+   "titulo": "Novo canal no WhatsApp amplia divulgação de precedentes qualificados do STJ",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/29122026-Novo-canal-no-WhatsApp-amplia-divulgacao-de-precedentes-qualificados-do-STJ.aspx",
+   "data": "2026-12-29T10:10:00+00:00"
+  },
+  {
+   "fonte": "STJ",
+   "titulo": "Operação Hangar Fantasma: mantida prisão de acusado de integrar grupo que distribuía drogas na Paraíba",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/29122026-Operacao-Hangar-Fantasma-mantida-prisao-de-acusado-de-integrar-esquema-de-trafico-na-Paraiba.aspx",
+   "data": "2026-12-29T10:00:00+00:00"
+  },
+  {
+   "fonte": "STJ",
+   "titulo": "Primeira Seção julgará incidência de contribuições previdenciárias e de IR sobre hora repouso alimentação",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/29122026-Primeira-Secao-julgara-incidencia-de-contribuicoes-previdenciarias-e-de-IR-sobre-hora-repouso-alimentacao-.aspx",
+   "data": "2026-12-29T09:55:00+00:00"
+  },
   {
    "fonte": "STJ",
    "titulo": "Tribunal terá sistema atualizado para calcular custas processuais conforme novos critérios legais",
@@ -15,30 +39,6 @@
    "titulo": "Divulgada lista de 78 desembargadores estaduais que concorrem às vagas de ministro, com 17 mulheres inscritas",
    "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/28122026-Divulgada-lista-de-78-desembargadores-estaduais-que-concorrem-as-vagas-de-ministro--com-17-mulheres-inscritas.aspx",
    "data": "2026-12-28T09:50:00+00:00"
-  },
-  {
-   "fonte": "STJ",
-   "titulo": "STJ cumpre meta do CNJ para julgamento de casos de violência contra a mulher",
-   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/25122026-STJ-cumpre-meta-do-CNJ-para-julgamento-de-casos-de-violencia-contra-a-mulher.aspx",
-   "data": "2026-12-25T09:50:00+00:00"
-  },
-  {
-   "fonte": "STJ",
-   "titulo": "Busca e apreensão em empresa exige demonstração de elementos de prova do crime investigado no local",
-   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/24122026-Busca-e-apreensao-em-empresa-exige-demonstracao-de-elementos-de-prova-do-crime-investigado-no-local.aspx",
-   "data": "2026-12-24T09:55:00+00:00"
-  },
-  {
-   "fonte": "STJ",
-   "titulo": "Divulgação não autorizada de imagem íntima é crime mesmo sem nudez total, decide Quinta Turma",
-   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/24122026-Divulgacao-nao-autorizada-de-imagem-intima-e-crime-mesmo-sem-nudez-total--decide-Quinta-Turma-.aspx",
-   "data": "2026-12-24T09:50:00+00:00"
-  },
-  {
-   "fonte": "STJ",
-   "titulo": "Presidente do STJ esclarece alcance de decisão que visa assegurar a continuidade da iluminação pública de SP",
-   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/23122026-Presidente-do-STJ-esclarece-alcance-de-decisao-que-visa-assegurar-a-continuidade-da-iluminacao-publica-de-SP.aspx",
-   "data": "2026-12-23T14:40:00+00:00"
   }
  ]
 }
