@@ -1,9 +1,21 @@
 {
- "atualizado": "2026-12-31T01:44:28.034291+00:00",
+ "atualizado": "2026-12-31T17:55:55.972289+00:00",
  "fontes": [
   "STJ"
  ],
  "itens": [
+  {
+   "fonte": "STJ",
+   "titulo": "Mantido monitoramento eletrônico de acusada de integrar grupo que praticava “golpe dos nudes”",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/31122026-Mantido-monitoramento-eletronico-de-acusada-de-integrar-grupo-que-praticava-“golpe-dos-nudes”.aspx",
+   "data": "2026-12-31T09:55:00+00:00"
+  },
+  {
+   "fonte": "STJ",
+   "titulo": "Relevância: STJ reafirma incidência de contribuição previdenciária sobre horas extras mesmo após Lei 13.485/2017",
+   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/31122026-Relevancia-STJ-reafirma-incidencia-de-contribuicao-previdenciaria-sobre-horas-extras-mesmo-apos-Lei-13-4852017.aspx",
+   "data": "2026-12-31T09:50:00+00:00"
+  },
   {
    "fonte": "STJ",
    "titulo": "STJ é competente para julgar ex-governador acusado de calúnia contra ministro do STF",
@@ -27,18 +39,6 @@
    "titulo": "Justiça deve verificar capacidade civil do contratante antes da arbitragem quando houver indícios de incapacidade",
    "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/30122026-Justica-deve-verificar-capacidade-civil-do-contratante-antes-da-arbitragem-quando-houver-indicios-de-incapacidade.aspx",
    "data": "2026-12-30T09:55:00+00:00"
-  },
-  {
-   "fonte": "STJ",
-   "titulo": "STJ abre novo prazo para habilitação de expositores na Feira do Pequeno Produtor",
-   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/29122026-STJ-abre-novo-prazo-para-habilitacao-de-expositores-na-Feira-do-Pequeno-Produtor.aspx",
-   "data": "2026-12-29T17:26:00+00:00"
-  },
-  {
-   "fonte": "STJ",
-   "titulo": "Novo canal no WhatsApp amplia divulgação de precedentes qualificados do STJ",
-   "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/29122026-Novo-canal-no-WhatsApp-amplia-divulgacao-de-precedentes-qualificados-do-STJ.aspx",
-   "data": "2026-12-29T10:10:00+00:00"
   }
  ]
 }
